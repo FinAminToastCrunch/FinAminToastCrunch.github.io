@@ -9,17 +9,19 @@ redirect_from:
 
 ## Welcome to my (mostly) research page!
 
-Hi! I am Fin, a part-time PhD student at NC State under Prof. Paul Franzon that is working as an electrical engineering COOP at MIT Lincoln Lab. I completed my undergraduate studies at the University of Texas at Austin, where I was honored to be a Terry Foundation Scholar. Later, I received the Qualcomm Fellowship along with other awards during my PhD studies. I am fortunate to have produced research with numerous labs across NC State, Harvard and MIT. My Google Scholar isn't always up to date; please consult my CV for my publications. 
+Hi! I am Fin. I recently defended my Ph.D. dissertation in Electrical Engineering at NC State under Prof. Paul D. Franzon. My research develops resource-aware machine-learning methods that use structured representations to solve problems in electronic design automation, scientific computing, and biomedical imaging.
 
-In my spare time I really enjoy playing soccer. My full first name is "Shafin" which in Arabic means "medical doctor"... my parents really wanted me to be a physician. Also, I really like neurodivergent people; if you're someone that needs help navigating a life situation, please feel free to reach out! 
+I recently completed an electrical engineering co-op at MIT Lincoln Laboratory, where I worked on methods for brain mapping, 3D ultrasound reconstruction, and mobile medical-imaging systems. During my Ph.D., I also produced research with labs across NC State, Harvard, and MIT.
 
+I completed my undergraduate studies at the University of Texas at Austin, where I was a Terry Foundation Scholar. I later received the Qualcomm Innovation Fellowship and contributed to research recognized with best-paper awards. My Google Scholar is not always up to date, so please consult my CV for my complete publication record.
+
+In my spare time, I enjoy playing soccer. My full first name is "Shafin," which in Arabic means "medical doctor." My parents really wanted me to become a physician. I also care deeply about supporting neurodivergent people. If you need help navigating a life situation, please feel free to reach out!
 
 <p style="color: red; font-weight: bold;">
-  I am on the research scientist / postdoc job market and expect to defend my Ph.D. by the end of 2026. Please reach out for details! 
+  I am currently seeking research scientist and postdoctoral opportunities in machine learning for engineering and scientific applications. Please reach out for details!
 </p>
 
-
-I am still putting this page together so if you see any issues please email me :D 
+I am still putting this page together, so if you see any issues, please email me :D
 
 ------
 

@@ -3,4 +3,4 @@ layout: page
 title: "CV"
 ---
 
-[Download my resume (PDF)](https://finamintoastcrunch.github.io/assets/pdfs/Fin_CV_unmuted.pdf)
+[Download my CV (PDF)](/assets/pdfs/Fin_CV_8_26_26.pdf)
