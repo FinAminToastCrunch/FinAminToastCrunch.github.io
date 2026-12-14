@@ -11,8 +11,8 @@ main:
   # - title: "Talks and Teaching"
   #   url: /teaching/    
     
-  - title: "CV"
-    url: /_pages/cv/
+  # - title: "CV"
+  #   url: /_pages/cv/
 
   # - title: "Legendary Papers"
   #   url: /legendary-papers/
