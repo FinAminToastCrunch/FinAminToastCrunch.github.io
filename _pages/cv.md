@@ -5,4 +5,4 @@ permalink: /_pages/cv/
 author_profile: true
 ---
 
-[Download my CV (PDF)](/assets/pdfs/Fin_CV_8_26_26.pdf)
+[Download my CV (PDF)](/assets/pdfs/Fin_Amin_Overleaf.pdf)
