@@ -1,0 +1,66 @@
+---
+layout: null
+permalink: /
+title: Fin Amin
+redirect_from:
+  - /about/
+  - /about.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fin Amin | Surgical Robotics and Signal Processing</title>
+<meta name="description" content="Fin Amin, Postdoctoral Researcher in Surgical Robotics and Signal Processing at Harvard/BIDMC.">
+<link rel="stylesheet" href="/assets/css/fin.css">
+</head>
+<body>
+<main>
+<header><div><h1>Fin Amin</h1>
+<div class="role">Postdoctoral Researcher in Surgical Robotics and Signal Processing</div>
+<div><a href="https://research.bidmc.org/surgical-informatics">Surgical Informatics Lab</a> at <strong>Harvard/BIDMC</strong><br>Harvard Medical School · Department of Surgery</div>
+<nav><a href="mailto:samin12@bidmc.harvard.edu">Email</a><a href="https://scholar.google.com/citations?user=yJv_j1AAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/FinAminToastCrunch">GitHub</a><a href="/assets/pdfs/Fin_Amin_Overleaf.pdf">CV</a></nav></div>
+<img src="/images/clippedCasual.jpg" alt="Fin Amin"></header>
+<p>I’m a postdoctoral researcher in the Surgical Informatics Lab at Harvard/BIDMC, where I’m advised by <a href="https://dbmi.hms.harvard.edu/people/gabriel-brat">Gabriel Brat</a>. I study how robots can learn from surgical demonstrations and how wearable sensors can help track hand motion when a surgeon’s hands slip out of view.</p>
+<p>I also collaborate with <a href="https://clear.csail.mit.edu/">Andreea Bobu’s CLEAR Lab at MIT CSAIL</a> on human-robot interaction. My earlier work there explored how robots infer what someone intended from a demonstration. My interest in human-centered learning grew out of my work at <a href="https://www.ll.mit.edu/r-d/biotechnology-and-human-systems">MIT Lincoln Laboratory</a>, where I worked on reconstructing 3D ultrasound volumes by estimating how someone moved a handheld probe.</p>
+<p>I started out in electronic design automation (EDA) during my PhD in electrical engineering at NC State. In <a href="https://paulfranzon.com/">Paul Franzon’s lab</a>, I studied how to use reinforcement learning to place components on a chip. That work earned me a Qualcomm Innovation Fellowship in 2023. I also contributed to two papers that won Best Paper Awards, one on gene regulation and the other on computer architecture.</p>
+<p>Before NC State, I earned my bachelor's degree in electrical engineering at the University of Texas at Austin, where I was a Terry Foundation Scholar and worked with <a href="https://www.ece.utexas.edu/people/faculty/alan-bovik">Alan Bovik</a>.</p>
+<p>In my spare time, I enjoy playing soccer. My full first name is "Shafin," which in Arabic means "medical doctor".... my parents really wanted me to become a physician. I also care deeply about supporting neurodivergent people. If you need help navigating a life situation, please feel free to reach out!</p>
+<details><summary>More About My Time at NC State</summary>
+<p>I also worked with <a href="https://jungeunkim.wordpress.ncsu.edu/">Jung-Eun Kim’s group</a> in Computer Science on what happens when a model gets more confident without getting more accurate. With the <a href="https://qcdb.ncsu.edu/subgroup/sozzani-lab/">Sozzani Lab</a>, I studied how to infer regulatory networks from measurements of plant proteins. In our paper <a href="https://ieeexplore.ieee.org/document/10379275">Optimal Brain Dissection</a>, we used neural network pruning to infer which genes may regulate one another from patterns in gene expression. The paper won a Best Paper Award at IEEE BIP 2023. I taught signals and systems and ran MATLAB labs, too.</p>
+<p>During my PhD I also worked with the <a href="https://edge.seas.harvard.edu/">Harvard Edge Computing Lab</a> on QuArch, a benchmark for computer architecture questions.</p></details>
+<section id="current">
+<h2>Current Research</h2>
+<h3>Learning Robot Policies from Egocentric Surgical Video</h3>
+<p>When a surgeon removes a stitch, they lift the thread away from the skin before cutting it. Can a robot learn that sequence by watching a video from the surgeon’s point of view? At Harvard/BIDMC, I’m testing whether a robot can use those demonstrations to work out where to grasp, when to lift, and how to position its tools when the stitch is in a different place.</p>
+<h3>Estimating Hand Motion Under Visual Occlusion</h3>
+<p>A head-mounted camera loses track of a surgeon’s hands whenever they are blocked by tools or leave the frame. Can sensors on the forearm fill the gap? At Harvard/BIDMC, I’m combining forearm electromyography (EMG) and inertial measurement units (IMUs) with egocentric video to recover 3D hand motion when the hands are hidden. Synchronized multi-camera recordings give us reference hand trajectories, so we can measure how much each sensor contributes as the view gets worse.</p>
+<h3>Is This Worth Asking?</h3>
+<p>Should an assistant ask “Do you like mysteries?” or “What did you enjoy about the last book you read?” With MIT’s CLEAR Lab, I’m studying how an assistant can choose its next question by estimating how much each possible answer would teach it about a person’s preferences. We’re comparing yes/no questions, requests to rate an example, and open-ended questions on the same scale.</p>
+</section>
+<section id="papers"><h2>Research Highlights</h2><p>My <a href="https://scholar.google.com/citations?user=yJv_j1AAAAAJ&amp;hl=en">Google Scholar profile</a> isn't always up to date. For my complete publication list, see my <a href="/assets/pdfs/Fin_Amin_Overleaf.pdf">CV</a>.</p>
+<article><a href="/images/fin-GIFT.svg" title="Open illustration"><img class="figure" src="/images/fin-GIFT.svg" alt="Two possible paths around objects, with a new route to the goal"></a>
+<div><small>MIT CLEAR Lab · IEEE International Conference on Robotics and Automation (ICRA 2026)</small><h3><a href="https://mit-clear-lab.github.io/GIFT/">GIFT: Generalizing Intent for Flexible Test-Time Rewards</a></h3>Fin Amin, Nathaniel Dennler, Andreea Bobu
+<p>How should a robot adapt a demonstration when the objects around it change?</p></div></article>
+<article><a href="/images/fin-A_Neural.svg" title="Open illustration"><img class="figure" src="/images/fin-A_Neural.svg" alt="A noisy probe trajectory and its smoothed estimate"></a>
+<div><small><a href="https://www.ll.mit.edu/r-d/biotechnology-and-human-systems">MIT Lincoln Lab Human Health &amp; Performance Systems</a> · IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2026)</small><h3><a href="https://doi.org/10.1109/ICASSP55912.2026.11463870">A Neural Boosting Framework for Contemporary Trackerless Freehand 3D Ultrasound Reconstruction Estimators</a></h3>Fin Amin, Benjamin W. Roop, Kevin J. Brady, Lars A. Gjesteby, Brian S. Baum
+<p>We learned to correct jitter and drift in the estimated path of a freehand ultrasound probe.</p></div></article>
+
+<article><a href="/images/fin-TMLR.svg" title="Open illustration"><img class="figure" src="/images/fin-TMLR.svg" alt="Confidence rising above the calibration diagonal"></a><div><small><a href="https://jungeunkim.wordpress.ncsu.edu/">Jung-Eun Kim&rsquo;s Lab</a> · Transactions on Machine Learning Research (TMLR 2025)</small><h3><a href="https://openreview.net/forum?id=AGQRij8iUC">The Over-Certainty Phenomenon in Modern Test-Time Adaptation Algorithms</a></h3>Fin Amin, Jung-Eun Kim<p>We showed how adapting a model to unfamiliar data can make it overconfident and studied how to preserve calibration.</p></div></article>
+<details><summary>Electronic Design Research</summary><article><a href="/images/fin-DepthGraph.svg" title="Open illustration"><img class="figure" src="/images/fin-DepthGraph.svg" alt="Two different layouts of the same circuit graph"></a><div><small>ACM/IEEE International Symposium on Machine Learning for CAD (MLCAD 2023)</small><h3><a href="https://ieeexplore.ieee.org/abstract/document/10299839">DepthGraphNet: Circuit Graph Isomorphism Detection via Siamese-Graph Neural Networks</a></h3><p>We used paired graph networks to determine whether two circuits have the same connectivity even when their components are labeled differently.</p></div></article>
+
+
+<article><a href="/images/fin-LAD.svg" title="Open illustration"><img class="figure" src="/images/fin-LAD.svg" alt="A large teacher network distilled into a smaller student network"></a><div><small>IEEE International Workshop on LLM-Aided Design (LAD 2024)</small><h3><a href="https://arxiv.org/abs/2406.13808">Can Low-Rank Knowledge Distillation in LLMs Be Useful for Microelectronic Reasoning?</a></h3><p>We tested how well a locally run language model could answer microelectronics questions after learning from a larger model.</p></div></article>
+
+
+<article><a href="/images/fin-QuArch.svg" title="Open illustration"><img class="figure" src="/images/fin-QuArch.svg" alt="Source documents feeding a question and answer pair"></a><div><small>IEEE Computer Architecture Letters (CAL 2025) · Best Paper Award</small><h3><a href="https://arxiv.org/abs/2501.01892">QuArch: A Question-Answering Dataset for AI Agents in Computer Architecture</a></h3><p>With the Harvard Edge Computing Lab, I helped build a benchmark for testing how well AI systems answer computer architecture questions.</p></div></article>
+
+
+<article><a href="/images/fin-SGF.svg" title="Open illustration"><img class="figure" src="/images/fin-SGF.svg" alt="A floorplan showing nearby placement choices on stacked dies"></a>
+<div><small>IEEE International Conference on Computer Design (ICCD 2026)</small><h3><a href="https://arxiv.org/abs/2406.10538">Addressing Large Action Spaces in 3D Floorplanning via Spatial Generalization</a></h3>Fin Amin, Nirjhor Rouf, Tse-Han Pan, Sounak Dutta, Md Kamal Ibn Shafi, Paul D. Franzon
+<p>We studied how a chip placement algorithm can use what it learns at one location to make decisions at nearby locations.</p></div></article>
+
+</details></section>
+
+</main></body></html>
