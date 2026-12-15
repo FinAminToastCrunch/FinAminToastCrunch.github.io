@@ -13,8 +13,21 @@ redirect_from:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fin Amin | Surgical Robotics and Signal Processing</title>
 <meta name="description" content="Fin Amin, Postdoctoral Researcher in Surgical Robotics and Signal Processing at Harvard/BIDMC.">
-<link rel="stylesheet" href="/assets/css/fin.css">
-<script>(function(){var t=localStorage.getItem("theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t})()</script>
+<link rel="stylesheet" href="/assets/css/fin.css?v={{ site.time | date: '%s' }}">
+<script>
+(function () {
+  let theme;
+  try {
+    theme = window.localStorage.getItem('theme');
+  } catch {
+    // Storage may be disabled. The toggle still works for this page.
+  }
+  if (theme !== 'light' && theme !== 'dark') {
+    theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  document.documentElement.dataset.theme = theme;
+})();
+</script>
 </head>
 <body>
 <main>
@@ -65,5 +78,28 @@ redirect_from:
 </details></section>
 
 </main>
-<script>(function(){var b=document.getElementById("theme-toggle"),r=document.documentElement;function label(){var dark=r.dataset.theme==="dark";b.textContent=dark?"☀️":"🌙";b.title=dark?"Switch to light mode":"Switch to dark mode";b.setAttribute("aria-label",b.title)}label();b.addEventListener("click",function(){r.dataset.theme=r.dataset.theme==="dark"?"light":"dark";localStorage.setItem("theme",r.dataset.theme);label()})})()</script>
+<script>
+(function () {
+  const button = document.getElementById('theme-toggle');
+  const root = document.documentElement;
+
+  function renderToggle() {
+    const dark = root.dataset.theme === 'dark';
+    button.textContent = dark ? '☀️' : '🌙';
+    button.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    button.setAttribute('aria-label', button.title);
+  }
+
+  button.addEventListener('click', function () {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    renderToggle();
+    try {
+      window.localStorage.setItem('theme', root.dataset.theme);
+    } catch {
+      // Saving a preference is optional.
+    }
+  });
+  renderToggle();
+})();
+</script>
 </body></html>
