@@ -8,3 +8,18 @@ footer{font-style:normal}article small{letter-spacing:.02em}
 @media(max-width:700px){article img.figure,.tag{margin:0 0 12px}h2{font-size:27px}nav{row-gap:6px}}
 
 #current h3{margin:20px 0 6px;color:#19559a}#current p{margin:0 0 18px}
+
+nav{align-items:center}
+#theme-toggle{display:inline-grid;place-items:center;width:32px;height:32px;font:19px/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif;background:transparent;border:0;border-radius:50%;padding:0;cursor:pointer}
+#theme-toggle:hover{background:#879fb52b}
+#theme-toggle:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+:root[data-theme=dark]{color-scheme:dark}
+[data-theme=dark] body{color:#d9dee4;background:#15181c}
+[data-theme=dark] a,[data-theme=dark] #theme-toggle,[data-theme=dark] summary,[data-theme=dark] #current h3{color:#7fb2ec}
+[data-theme=dark] a:hover,[data-theme=dark] #theme-toggle:hover{color:#f0a08f}
+[data-theme=dark] article{color:#a7b0ba;border-top-color:#2f353c}
+[data-theme=dark] article p{color:#d9dee4}
+[data-theme=dark] article small{color:#e8a593}
+[data-theme=dark] details,[data-theme=dark] footer{border-top-color:#2f353c}
+[data-theme=dark] .tag{color:#a9bfd8}
+[data-theme=dark] article img.figure{background:#eef2f6;border-radius:6px;padding:6px}
