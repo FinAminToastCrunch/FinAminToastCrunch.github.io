@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 160 96" stroke-linecap="round" stroke-linejoin="round"><title>Two possible paths around objects, with a new route to the goal</title><path d="M15 76 C25 9 50 38 76 48 S137 76 145 19" stroke="#8ca3b8" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/><rect x="42" y="38" width="17" height="17" rx="2" fill="#e6eff7" stroke="#8ca3b8" stroke-width="1.3"/><rect x="101" y="45" width="17" height="17" rx="2" fill="#e6eff7" stroke="#8ca3b8" stroke-width="1.3"/><path d="M15 76 C76 84 79 9 145 19" stroke="#195da3" stroke-width="3" fill="none" /><circle cx="15" cy="76" r="5" fill="#195da3" stroke="white" stroke-width="1.4"/><circle cx="145" cy="19" r="5" fill="#195da3" stroke="white" stroke-width="1.4"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 160 96" fill="none" stroke="#8ca3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<title>Learning to pack art supplies</title>
+<path d="M111 44Q111 34 121 34H133Q143 34 143 44L147 76Q147 81 142 81H112Q107 81 107 76Z" fill="#e6eff7"/>
+<path d="M121 34v-3q0-7 6-7t6 7v3"/>
+<path d="M108 50Q126 57 146 50" fill="#c1d9ed"/>
+<rect x="116" y="61" width="22" height="13" rx="4" fill="#fff"/>
+<path d="M117 65h20"/>
+<g transform="rotate(40 20 26)"><path d="M17 20h6l-1 21q-2 6-4 0Z" fill="#e6eff7"/><path d="M17 20C10 13 20 10 20 5Q30 15 23 20Z" fill="#91b2cf"/><path d="M17 24h6"/></g>
+<path d="M36 21C68 -5 101 19 127 49" stroke-dasharray="3 4"/>
+<circle cx="36" cy="21" r="3.3" fill="#8ca3b8" stroke="white"/>
+<g stroke="#195da3"><path d="M8 87L20 47L33 87M20 72V84" stroke-width="2"/><rect x="6" y="53" width="29" height="22" rx="1.4" fill="#e6eff7"/><path d="M7 71L15 62L22 69L26 65L34 72V74H7Z" fill="#94bbdf" stroke="none"/><circle cx="26" cy="59" r="2.4" fill="#195da3" stroke="none"/><path d="M4 76H37" stroke-width="2.2"/></g>
+<path d="M42 65C77 66 88 20 127 49" stroke="#195da3" stroke-width="2.8"/>
+<g fill="#195da3" stroke="white"><circle cx="42" cy="65" r="4.4"/><circle cx="127" cy="49" r="4.6"/></g>
+</svg>
